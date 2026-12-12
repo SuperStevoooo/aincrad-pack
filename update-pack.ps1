@@ -48,7 +48,8 @@ function Add-OwnJar($jarPath) {
     } else {
         $url = "https://github.com/$Repo/releases/download/$tag/" + [Uri]::EscapeDataString($file)
         if (-not $NoPush) {
-            & gh release view $tag --repo $Repo *> $null
+            $ErrorActionPreference = 'Continue'   # gh writes progress to stderr; don't treat that as a failure
+            & cmd /c "gh release view $tag --repo $Repo >nul 2>&1"
             if ($LASTEXITCODE -eq 0) {
                 & gh release upload $tag $jar --repo $Repo --clobber
             } else {
@@ -99,6 +100,7 @@ Write-Host "Pack rebuilt."
 
 if (-not $NoPush) {
     Push-Location $Root
+    $ErrorActionPreference = 'Continue'   # git writes normal progress to stderr
     try {
         & git add -A
         & git commit -m ("Pack update " + (Get-Date -Format 'yyyy-MM-dd HH:mm'))

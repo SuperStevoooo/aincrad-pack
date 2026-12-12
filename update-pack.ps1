@@ -82,6 +82,8 @@ function Update-Index {
         $lines += "file = `"$rel`""
         $lines += "hash = `"$(Sha256 $_.FullName)`""
         if ($rel.EndsWith('.pw.toml')) { $lines += 'metafile = true' }
+        # Settings files are first-launch defaults only: never overwrite a player's own changes.
+        if ($rel -eq 'options.txt' -or $rel.StartsWith('config/')) { $lines += 'preserve = true' }
         $lines += ''
     }
     $indexPath = Join-Path $PackDir 'index.toml'

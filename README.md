@@ -18,6 +18,7 @@ The old version is swapped out on players' PCs automatically.
 - **Add a mod from Modrinth**: ask Claude to add it (it writes a small `.pw.toml` file in `pack\mods`).
 - **Add a config file or resource pack**: put it in `pack\config\...` or `pack\resourcepacks\...`
   the same way it sits in `.minecraft`, then double-click UPDATE-PACK.bat with nothing dragged on it.
+- **Default settings**: `pack\options.txt` (controls, GUI 3x, FOV 100) and the files in `pack\config\` are only given to a player the first time. After that the player's own changes are kept, even when you update.
 - **Remove a mod** (add-only rule: only if you really mean it): delete its `.pw.toml` in `pack\mods`,
   then double-click UPDATE-PACK.bat. It gets removed from players' PCs too.
 

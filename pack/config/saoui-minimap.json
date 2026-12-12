@@ -1,0 +1,13 @@
+{
+  "shown": false,
+  "pixelsPerBlock": 2,
+  "x": -0.6399999,
+  "y": -0.019999996,
+  "z": -0.7499999,
+  "yaw": 60.0,
+  "width": 0.24000004,
+  "opacity": 0.95,
+  "edgeRange": 120,
+  "edgeMax": 3,
+  "followHud": false
+}

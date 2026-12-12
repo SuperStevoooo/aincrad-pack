@@ -1,6 +1,31 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/emotecraft.json"
+hash = "83a6e69c43c2bda61ed0c212d45c5703cd1860b4792f85f263837d501e346aa0"
+preserve = true
+
+[[files]]
+file = "config/questtrackerhud-client.json"
+hash = "7e0bc71d3317cc2bd802fd6c7113ef96234df6d60e12d0b6e9c6c7e9236ac4ab"
+preserve = true
+
+[[files]]
+file = "config/saoui-holo.json"
+hash = "973bb8d5af6532dac02f88ee110e74cc6485feac49a6ec9449f7e62c8ed387c4"
+preserve = true
+
+[[files]]
+file = "config/saoui-hud-layout.json"
+hash = "2a60f0a3b50b1896d4baca7029cfa0dc688e5e0fb0a997a7f36e2bb126de0706"
+preserve = true
+
+[[files]]
+file = "config/saoui-minimap.json"
+hash = "e1f202da6cda32c9da6527de25c3252907e70ae5d7aba0035918a3f0b77f524d"
+preserve = true
+
+[[files]]
 file = "mods/distant-horizons.pw.toml"
 hash = "d7fdacbdce59e80125f5e7fd989677eb076ac859f1d0cf14d242e93d68a07079"
 metafile = true
@@ -64,4 +89,9 @@ metafile = true
 file = "mods/sodium-extra.pw.toml"
 hash = "23bd2f19c11a1b0b2870dafd6d5321af3549b22e84149bfd6ff3ff49af388788"
 metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "36e519f0bb3326eec06dff8a5b7f53fcbebfa316f89679dd696030e51d4961a0"
+preserve = true
 

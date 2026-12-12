@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "migrated": [],
+  "elements": {
+    "quest_compass": {
+      "anchor": "TOP_RIGHT",
+      "x": 0.0,
+      "y": 0.0,
+      "moved": false,
+      "scale": 1.0,
+      "visible": true
+    },
+    "ml_flow": {
+      "anchor": "BOTTOM_CENTER",
+      "x": 0.0,
+      "y": 0.0,
+      "moved": false,
+      "scale": 1.0,
+      "visible": true
+    },
+    "mail": {
+      "anchor": "BOTTOM_LEFT",
+      "x": 0.0,
+      "y": 0.0,
+      "moved": false,
+      "scale": 1.0,
+      "visible": true
+    },
+    "ml_boss": {
+      "anchor": "TOP_CENTER",
+      "x": 0.0,
+      "y": 0.0,
+      "moved": false,
+      "scale": 1.0,
+      "visible": true
+    },
+    "minimap": {
+      "anchor": "CENTER_LEFT",
+      "x": 266.0,
+      "y": 47.0,
+      "moved": true,
+      "scale": 1.0,
+      "visible": true,
+      "natural": [
+        8.0,
+        0.0,
+        120.0,
+        94.0
+      ]
+    },
+    "loot": {
+      "anchor": "BOTTOM_RIGHT",
+      "x": 0.0,
+      "y": 0.0,
+      "moved": false,
+      "scale": 1.0,
+      "visible": true,
+      "natural": [
+        -11.408447,
+        -8.873169,
+        83.11334,
+        17.730846
+      ]
+    },
+    "quest_tracker": {
+      "anchor": "TOP_RIGHT",
+      "x": 0.0,
+      "y": 0.0,
+      "moved": false,
+      "scale": 1.0,
+      "visible": true
+    },
+    "mail_notice": {
+      "anchor": "CENTER_LEFT",
+      "x": 0.0,
+      "y": 0.0,
+      "moved": false,
+      "scale": 1.0,
+      "visible": true
+    },
+    "ml_charge": {
+      "anchor": "BOTTOM_CENTER",
+      "x": 0.0,
+      "y": 0.0,
+      "moved": false,
+      "scale": 1.0,
+      "visible": true
+    },
+    "notifications": {
+      "anchor": "BOTTOM_RIGHT",
+      "x": 0.0,
+      "y": 0.0,
+      "moved": false,
+      "scale": 1.0,
+      "visible": true
+    },
+    "player": {
+      "anchor": "TOP_LEFT",
+      "x": 0.0,
+      "y": 0.0,
+      "moved": false,
+      "scale": 1.0,
+      "visible": true,
+      "natural": [
+        6.438095,
+        12.87619,
+        340.1704,
+        45.625046
+      ]
+    }
+  }
+}

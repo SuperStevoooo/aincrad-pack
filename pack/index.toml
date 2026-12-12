@@ -1,8 +1,18 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/distant-horizons.pw.toml"
+hash = "d7fdacbdce59e80125f5e7fd989677eb076ac859f1d0cf14d242e93d68a07079"
+metafile = true
+
+[[files]]
 file = "mods/emotecraft.pw.toml"
 hash = "98ab5be03902be81f36306cea0160f6af6764ff4d85350cd0b53e3d327ce43d7"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "21a57a49527bc75400997404c439579c3e2c64a66e28e9e6a6a5528579fc11b2"
 metafile = true
 
 [[files]]
@@ -11,8 +21,28 @@ hash = "af4c96fcc59bec634f457bf7693496f203ceaac28a180e84a73c488a1a2895cb"
 metafile = true
 
 [[files]]
+file = "mods/iris.pw.toml"
+hash = "7262c5dea44f3ef66051c5300f498d03ad64f97cc5c920dd04ec8f0ba607bb92"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "dc9906e45919f5b3a31e3d5582cd97bdd7534f56c2a5e730b9de41875a97e1eb"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "9d429b7591bac067091cfa35a9b17d43763cf412a1f27b5b20f4b81236bd1372"
+metafile = true
+
+[[files]]
 file = "mods/player-animation-library.pw.toml"
 hash = "b76270e9169affe12ece1a7993c1aaa6b9f32d815ff4275e15f8be13b89a6d03"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "a4c435e9a1f73fc2bc34b144e582c2e019d0a3eec99925ddd2aaae727370ea76"
 metafile = true
 
 [[files]]
@@ -23,5 +53,15 @@ metafile = true
 [[files]]
 file = "mods/saoui.pw.toml"
 hash = "c56322cd591ef03aa9eb880b2f08770508fcd65c36c1512c81dca5b0c470d9e8"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "a899b14d4bbab643586ac2734da162e9cae579d461f81776804c598a03297ebe"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "23bd2f19c11a1b0b2870dafd6d5321af3549b22e84149bfd6ff3ff49af388788"
 metafile = true
 

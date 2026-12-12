@@ -1,0 +1,27 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/emotecraft.pw.toml"
+hash = "98ab5be03902be81f36306cea0160f6af6764ff4d85350cd0b53e3d327ce43d7"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "af4c96fcc59bec634f457bf7693496f203ceaac28a180e84a73c488a1a2895cb"
+metafile = true
+
+[[files]]
+file = "mods/player-animation-library.pw.toml"
+hash = "2d9d81a3a5c566c0722892ba20f67c3a06719132ac8b7693a3a7f6b328ff1498"
+metafile = true
+
+[[files]]
+file = "mods/saojob.pw.toml"
+hash = "50988997ecd3e9da204ed3bffad494d84759a1b6b085263b9149aa32f123505e"
+metafile = true
+
+[[files]]
+file = "mods/saoui.pw.toml"
+hash = "c56322cd591ef03aa9eb880b2f08770508fcd65c36c1512c81dca5b0c470d9e8"
+metafile = true
+

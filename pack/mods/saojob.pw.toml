@@ -1,0 +1,8 @@
+name = "SaoJob"
+filename = "saojob-1.1.2+mc26.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/SuperStevoooo/aincrad-pack/releases/download/saojob-1.1.2-mc26.2/saojob-1.1.2%2Bmc26.2.jar"
+hash-format = "sha256"
+hash = "4f2a901a57b7fa25e2fd7f0cdc06ff4dfb45c05802afff778885680ebe6599a9"

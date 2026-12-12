@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to join Aincrad</title>
+<meta name="claude:search" content="A player guide for joining the Aincrad Minecraft server. It walks through installing Prism Launcher, importing the Aincrad instance from a link and pressing Play, with the client mods downloading and updating automatically. Dark sky-blue page with white menu-style panels and an orange accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#0b1a2e;--sky:#123a63;--panel:light-dark(#ffffff,#16263b);--pink:light-dark(#4a5568,#b8c4d6);--ink:light-dark(#1a2433,#eef3fa);--acc:#f39a1e;--line:light-dark(#dde3ec,#2a3d57)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:radial-gradient(120% 90% at 70% 0%,#2f6fa8 0%,var(--sky) 45%,var(--bg) 100%);color:#fff;padding:56px 20px 64px}
+.wrap{max-width:1000px;margin:0 auto}
+h1{font:800 clamp(36px,6vw,52px)/1.05 "Exo 2",sans-serif;margin:0 0 14px}
+header p{font-size:18px;max-width:60ch;margin:0;color:#d6e6f7}
+.ring{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap}
+.ring span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 14px;font-size:14px}
+main{padding:0 20px 60px;margin-top:-30px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.steps li{background:var(--panel);border-radius:14px;padding:22px 22px 22px 84px;position:relative;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.steps li::before{content:attr(data-n);position:absolute;left:22px;top:20px;width:44px;height:44px;border-radius:50%;background:var(--acc);color:#fff;font:800 22px/44px "Exo 2",sans-serif;text-align:center}
+h2{font:600 22px/1.2 "Exo 2",sans-serif;margin:4px 0 8px}
+h3{font:600 20px/1.2 "Exo 2",sans-serif;margin:0 0 10px;color:#fff}
+.steps p{margin:6px 0;color:var(--pink)}
+.steps b{color:var(--ink)}
+a{color:var(--acc);font-weight:600}
+.copy{display:flex;gap:8px;margin:12px 0 4px;flex-wrap:wrap}
+.copy code{flex:1 1 300px;background:light-dark(#f1f4f9,#0e1a2a);border:1px solid var(--line);border-radius:8px;padding:11px 12px;font:14px/1.4 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;color:var(--ink)}
+button{min-height:44px;padding:0 18px;border:0;border-radius:8px;background:var(--acc);color:#fff;font:600 15px Inter,sans-serif;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #7cc4ff;outline-offset:2px}
+section.more{margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.more div{border:1px solid #2a4a70;border-radius:14px;padding:20px;color:#c9d8ea}
+.more p{margin:6px 0}
+.more b{color:#fff}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Link start: joining Aincrad</h1>
+<p>Three steps, about five minutes. After that the Aincrad client mods update themselves every time you press Play, so you never have to download anything again.</p>
+<div class="ring"><span>Minecraft Java 26.2</span><span>Fabric</span><span>Prism Launcher</span><span>Auto-updates</span></div>
+</div></header>
+<main><div class="wrap">
+<ol class="steps">
+<li data-n="1">
+<h2>Install Prism Launcher</h2>
+<p>Download it free from <a href="https://prismlauncher.org/download/">prismlauncher.org</a> and install it.</p>
+<p>Open it, click <b>Accounts</b> (top right) then <b>Manage Accounts</b>, and add your <b>Microsoft</b> account. You need to own Minecraft Java Edition.</p>
+</li>
+<li data-n="2">
+<h2>Add the Aincrad instance</h2>
+<p>In Prism click <b>Add Instance</b>, then <b>Import</b> on the left. Paste this link into the box and press <b>OK</b>:</p>
+<div class="copy"><code id="url">https://github.com/SuperStevoooo/aincrad-pack/releases/download/player-setup/Aincrad-Prism.zip</code><button id="cp" type="button">Copy link</button></div>
+<p>An instance called <b>Aincrad</b> appears, already set to Minecraft 26.2 with Fabric and 4 GB of memory.</p>
+</li>
+<li data-n="3">
+<h2>Press Play</h2>
+<p>Select <b>Aincrad</b> and press <b>Launch</b>. The first time, a small window downloads the mods (about 290 MB, so give it a minute). If Prism asks about Java, let it download Java 25 for you.</p>
+<p>When the game opens, go to <b>Multiplayer</b>, <b>Add Server</b>, and enter the server address from the Aincrad Discord.</p>
+</li>
+</ol>
+
+<section class="more">
+<div><h3>Updates</h3><p>Just press Play. Each launch checks for a new Aincrad version and swaps in the new files before the game starts. If the server says your client is out of date, close the game and launch again.</p></div>
+<div><h3>If something goes wrong</h3>
+<p><b>The update window shows an error:</b> check your internet and launch again. If you're offline it lets you play with what you already have.</p>
+<p><b>Game crashes on start:</b> in Prism, right-click Aincrad, <b>Folder</b>, open <b>logs</b> and send <b>latest.log</b> to staff.</p>
+<p><b>Your own extra mods</b> (minimaps, shaders) are fine to add to the mods folder; the updater leaves files it didn't install alone.</p></div>
+</section>
+</div></main>
+<script>{
+const b=document.getElementById('cp');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('url').textContent);b.textContent='Copied'}catch(e){b.textContent='Select and copy the link'}setTimeout(()=>b.textContent='Copy link',2000)});
+}</script>
+</body>
+</html>

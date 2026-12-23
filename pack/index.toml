@@ -77,7 +77,7 @@ metafile = true
 
 [[files]]
 file = "mods/saoui.pw.toml"
-hash = "61f9dd1b2f37dc98124f88c87afb6c597be4ca9339610e75db12b8442dfeddd3"
+hash = "5bb0df22233ca8a8edc4f98e6d04b4236d1fdcf3c6969be02b739efc2c0ef0e3"
 metafile = true
 
 [[files]]

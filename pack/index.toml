@@ -72,7 +72,7 @@ metafile = true
 
 [[files]]
 file = "mods/saojob.pw.toml"
-hash = "50988997ecd3e9da204ed3bffad494d84759a1b6b085263b9149aa32f123505e"
+hash = "1b2fa5cda302354d52cb3ae457cb65357c73ca73d2e80bb5a9a9981223945141"
 metafile = true
 
 [[files]]

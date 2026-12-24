@@ -1,12 +1,12 @@
 name = "Aincrad"
 author = "ste"
-version = "2026.12.24-0049"
+version = "2026.12.24-0328"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "92dbe2910b93dec7c643c6c814584524a4039090b9d41ec508b56eeef26122b0"
+hash = "2142f73b4647de6ed655d7ce55e59ab1d8f95349ce3ec426369d7882606d6f7e"
 
 [versions]
 minecraft = "26.2"

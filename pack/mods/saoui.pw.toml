@@ -1,8 +1,8 @@
 name = "Aincrad UI (SAOUI Aincrad edit for 26.2)"
-filename = "AincradUI-2.26.7+aincrad.64-mc26.2.jar"
+filename = "AincradUI-2.26.7+aincrad.66-mc26.2.jar"
 side = "both"
 
 [download]
-url = "https://github.com/SuperStevoooo/aincrad-pack/releases/download/saoui-2.26.7-aincrad.64-mc26.2/AincradUI-2.26.7%2Baincrad.64-mc26.2.jar"
+url = "https://github.com/SuperStevoooo/aincrad-pack/releases/download/saoui-2.26.7-aincrad.66-mc26.2/AincradUI-2.26.7%2Baincrad.66-mc26.2.jar"
 hash-format = "sha256"
-hash = "2073d0e5c2d28c5f8f0891aa0b95adff29f0aa0f35c2ddabb79cb84c1ab22274"
+hash = "d142a1a644dc45e74769fe4e54ca9e313f575a0c7640d67e25cbe24f8247c151"

@@ -1,8 +1,8 @@
 name = "Arkavel UI"
-filename = "AincradUI-2.26.7+aincrad.80-mc26.2.jar"
+filename = "AincradUI-2.26.7+aincrad.82-mc26.2.jar"
 side = "both"
 
 [download]
-url = "https://github.com/SuperStevoooo/aincrad-pack/releases/download/saoui-2.26.7-aincrad.80-mc26.2/AincradUI-2.26.7%2Baincrad.80-mc26.2.jar"
+url = "https://github.com/SuperStevoooo/aincrad-pack/releases/download/saoui-2.26.7-aincrad.82-mc26.2/AincradUI-2.26.7%2Baincrad.82-mc26.2.jar"
 hash-format = "sha256"
-hash = "718efe0ec68e3b317eb1c2409bee1420aa58d16eee9c17575e8307f03ae4677d"
+hash = "3c71164095b76c7fcd5806e74e94a78afbb69efe40ab8cb860ab793e3646a347"
